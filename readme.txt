@@ -1,5 +1,5 @@
 ================================================================
-  HIS OPD Data Assistant v2.3.62 使用說明
+  HIS OPD Data Assistant v2.3.63 使用說明
   (原名 Lab Data Formatter)
   作者：吳岳霖醫師  DAL93@tpech.gov.tw
 ================================================================
@@ -144,15 +144,15 @@
       異常列出數值（C3/C4:62(L)/WNL、cryo(+)），沒有參考值就照原文。
       最後一次擷取後 30 秒，暫存與整理結果全部清除，避免前一位病人的資料
       混入下一位；Ctrl+3 / Alt+2 請在 30 秒內按（右鍵擷取後 Ctrl+V 不受影響）。
-  27. 健保雲端 PC 血糖同日多次全部列出、群組缺第一項仍合併（v2.3.62）
+  27. 健保雲端 PC 血糖同日多次全部列出、群組缺第一項仍合併（v2.3.62–v2.3.63）
       Glucose (PC/DEXTRO)→PC:300/263/216、GLU(AC)→AC；Hb/PLT:12.3/193；
-      略過 IG%；Osmolality→Osmo
+      略過 IG%；Osmolality→Osmo；血液沒寫 AC/PC 的 Glucose→Glu:118
 
 ================================================================
 
 【安裝方式】
 
-  1. 從網頁下載 LabFormatter_v2.3.62.exe
+  1. 從網頁下載 LabFormatter_v2.3.63.exe
      下載網址：https://andrew22tw.github.io/HIS_OPD_DATA_Assistant/
   2. 放在桌面或任何位置
   3. 雙擊啟動，圖示出現在右下角系統匣
@@ -350,6 +350,9 @@
 
 【更新紀錄】
 
+  v2.3.63 (2026-12-30)
+          - 健保雲端血液檢體沒寫 AC/PC 的 Glucose 顯示為 Glu:118
+            （Glucose (random) 也寫 Glu）；尿液 Glucose 仍略過
   v2.3.62 (2026-12-30)
           - 健保雲端 Glucose (PC/DEXTRO) 整理成 PC:，同一天多次全部列出
             PC:300/263/216；GLU(AC) 認成 AC
